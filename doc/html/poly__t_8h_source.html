@@ -1,0 +1,160 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Poly: Исходный файл C:/Users/vovan/source/repos/Poly/Poly/poly_t.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Poly
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('poly__t_8h_source.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">poly_t.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="poly__t_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    <span class="keywordtype">int</span>* degrees;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keywordtype">int</span>* coefficients;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>}<a class="code hl_struct" href="structpoly__t.html">poly_t</a>;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keywordtype">char</span>* <a class="code hl_function" href="poly__t_8h.html#a96dfc5f55d847621d031a52fedd3a32e">PolyRead</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keywordtype">void</span> <a class="code hl_function" href="poly__t_8h.html#ab275b9c6603d88a7aa26e341dedb374a">PolyWrite</a>(<span class="keywordtype">char</span>* poly_str);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keywordtype">void</span> <a class="code hl_function" href="poly__t_8h.html#a74876ae937418e8f9f5b3d6798e207a3">PolyDestroy</a>(<span class="keywordtype">char</span>* str);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><a class="code hl_struct" href="structpoly__t.html">poly_t</a> <a class="code hl_function" href="poly__t_8h.html#ac0e9a4c3c42db3f161d3b13e483818e7">PolyParse</a>(<span class="keywordtype">char</span>* str);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keywordtype">char</span>* <a class="code hl_function" href="poly__t_8h.html#a860cba31aa3408b19e6cdb05441f8b52">PolyFormat</a>(<a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="poly__t_8h.html#a47ec7cd52f387e53626216534188412c">   50</a></span><a class="code hl_struct" href="structpoly__t.html">poly_t</a>* <a class="code hl_function" href="poly__t_8h.html#a47ec7cd52f387e53626216534188412c">PolyCreate</a>(<span class="keywordtype">int</span>* str, <span class="keywordtype">int</span> size);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><a class="code hl_struct" href="structpoly__t.html">poly_t</a> <a class="code hl_function" href="poly__t_8h.html#ad75bc8b9b6582194078cf8b8662a114e">PolyAdd</a>(<a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly1, <a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly2);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><a class="code hl_struct" href="structpoly__t.html">poly_t</a> <a class="code hl_function" href="poly__t_8h.html#a8f79c473cd8d6754ebf7d9227943750b">PolySub</a>(<a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly1, <a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly2);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><a class="code hl_struct" href="structpoly__t.html">poly_t</a> <a class="code hl_function" href="poly__t_8h.html#ae61e1ef515e985768ecc95dcc673a384">PolyMul</a>(<a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly1, <a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly2);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="keywordtype">int</span> <a class="code hl_function" href="poly__t_8h.html#aad9e006fc0b06b4abfb45bde0ae36231">PolyEvaluate</a>(<span class="keywordtype">int</span> x, <a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="keywordtype">int</span> <a class="code hl_function" href="poly__t_8h.html#a7ee6c69237d31788b2b45b4bda389471">PolyElement</a>(<span class="keywordtype">int</span> x, <a class="code hl_struct" href="structpoly__t.html">poly_t</a> poly);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><a class="code hl_struct" href="structpoly__t.html">poly_t</a> <a class="code hl_function" href="poly__t_8h.html#a3a14e6cddbf1287191f26650eb0c3533">PolyFromInt</a>(<span class="keywordtype">int</span> n, <span class="keywordtype">int</span>* poly);</div>
+<div class="ttc" id="apoly__t_8h_html_a3a14e6cddbf1287191f26650eb0c3533"><div class="ttname"><a href="poly__t_8h.html#a3a14e6cddbf1287191f26650eb0c3533">PolyFromInt</a></div><div class="ttdeci">poly_t PolyFromInt(int n, int *poly)</div><div class="ttdoc">Создает полином в полиномной переменной (n-1) степени</div><div class="ttdef"><b>Определения</b> poly_t.c:338</div></div>
+<div class="ttc" id="apoly__t_8h_html_a47ec7cd52f387e53626216534188412c"><div class="ttname"><a href="poly__t_8h.html#a47ec7cd52f387e53626216534188412c">PolyCreate</a></div><div class="ttdeci">poly_t * PolyCreate(int *str, int size)</div><div class="ttdoc">Выделяет память для массива чисел</div></div>
+<div class="ttc" id="apoly__t_8h_html_a74876ae937418e8f9f5b3d6798e207a3"><div class="ttname"><a href="poly__t_8h.html#a74876ae937418e8f9f5b3d6798e207a3">PolyDestroy</a></div><div class="ttdeci">void PolyDestroy(char *str)</div><div class="ttdoc">Очищает строку</div><div class="ttdef"><b>Определения</b> poly_t.c:143</div></div>
+<div class="ttc" id="apoly__t_8h_html_a7ee6c69237d31788b2b45b4bda389471"><div class="ttname"><a href="poly__t_8h.html#a7ee6c69237d31788b2b45b4bda389471">PolyElement</a></div><div class="ttdeci">int PolyElement(int x, poly_t poly)</div><div class="ttdoc">Возвращает коэффициент полинома под данным номером</div><div class="ttdef"><b>Определения</b> poly_t.c:334</div></div>
+<div class="ttc" id="apoly__t_8h_html_a860cba31aa3408b19e6cdb05441f8b52"><div class="ttname"><a href="poly__t_8h.html#a860cba31aa3408b19e6cdb05441f8b52">PolyFormat</a></div><div class="ttdeci">char * PolyFormat(poly_t poly)</div><div class="ttdoc">Переводит полином из полиномной переменной в строку</div><div class="ttdef"><b>Определения</b> poly_t.c:147</div></div>
+<div class="ttc" id="apoly__t_8h_html_a8f79c473cd8d6754ebf7d9227943750b"><div class="ttname"><a href="poly__t_8h.html#a8f79c473cd8d6754ebf7d9227943750b">PolySub</a></div><div class="ttdeci">poly_t PolySub(poly_t poly1, poly_t poly2)</div><div class="ttdoc">Вычитает из одного полинома другой</div><div class="ttdef"><b>Определения</b> poly_t.c:258</div></div>
+<div class="ttc" id="apoly__t_8h_html_a96dfc5f55d847621d031a52fedd3a32e"><div class="ttname"><a href="poly__t_8h.html#a96dfc5f55d847621d031a52fedd3a32e">PolyRead</a></div><div class="ttdeci">char * PolyRead(void)</div><div class="ttdoc">Считывает многочлен в строку</div><div class="ttdef"><b>Определения</b> poly_t.c:119</div></div>
+<div class="ttc" id="apoly__t_8h_html_aad9e006fc0b06b4abfb45bde0ae36231"><div class="ttname"><a href="poly__t_8h.html#aad9e006fc0b06b4abfb45bde0ae36231">PolyEvaluate</a></div><div class="ttdeci">int PolyEvaluate(int x, poly_t poly)</div><div class="ttdoc">Вычисляет значение полинома в точке</div><div class="ttdef"><b>Определения</b> poly_t.c:324</div></div>
+<div class="ttc" id="apoly__t_8h_html_ab275b9c6603d88a7aa26e341dedb374a"><div class="ttname"><a href="poly__t_8h.html#ab275b9c6603d88a7aa26e341dedb374a">PolyWrite</a></div><div class="ttdeci">void PolyWrite(char *poly_str)</div><div class="ttdoc">Выводит многочлен в консоль</div><div class="ttdef"><b>Определения</b> poly_t.c:134</div></div>
+<div class="ttc" id="apoly__t_8h_html_ac0e9a4c3c42db3f161d3b13e483818e7"><div class="ttname"><a href="poly__t_8h.html#ac0e9a4c3c42db3f161d3b13e483818e7">PolyParse</a></div><div class="ttdeci">poly_t PolyParse(char *str)</div><div class="ttdoc">Переводит полином из строки в полиномную переменную</div><div class="ttdef"><b>Определения</b> poly_t.c:23</div></div>
+<div class="ttc" id="apoly__t_8h_html_ad75bc8b9b6582194078cf8b8662a114e"><div class="ttname"><a href="poly__t_8h.html#ad75bc8b9b6582194078cf8b8662a114e">PolyAdd</a></div><div class="ttdeci">poly_t PolyAdd(poly_t poly1, poly_t poly2)</div><div class="ttdoc">Сложение двух полиномов</div><div class="ttdef"><b>Определения</b> poly_t.c:224</div></div>
+<div class="ttc" id="apoly__t_8h_html_ae61e1ef515e985768ecc95dcc673a384"><div class="ttname"><a href="poly__t_8h.html#ae61e1ef515e985768ecc95dcc673a384">PolyMul</a></div><div class="ttdeci">poly_t PolyMul(poly_t poly1, poly_t poly2)</div><div class="ttdoc">Умножает один полином на второй</div><div class="ttdef"><b>Определения</b> poly_t.c:292</div></div>
+<div class="ttc" id="astructpoly__t_html"><div class="ttname"><a href="structpoly__t.html">poly_t</a></div><div class="ttdoc">Полиномная переменная</div><div class="ttdef"><b>Определения</b> poly_t.c:5</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_ad3d8d2e70f2c69fa38c342c9d89b2e5.html">Poly</a></li><li class="navelem"><a class="el" href="poly__t_8h.html">poly_t.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,253 @@
+\doxysection{Файл C\+:/\+Users/vovan/source/repos/\+Poly/\+Poly/poly\+\_\+t.c}
+\hypertarget{poly__t_8c}{}\label{poly__t_8c}\index{C:/Users/vovan/source/repos/Poly/Poly/poly\_t.c@{C:/Users/vovan/source/repos/Poly/Poly/poly\_t.c}}
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$malloc.\+h$>$}\newline
+{\ttfamily \#include $<$math.\+h$>$}\newline
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em Полиномная переменная \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} \mbox{\hyperlink{poly__t_8c_a2a0d22b82283616b062550bb141293b0}{Poly\+Create}} (\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly, int size)
+\item 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} \mbox{\hyperlink{poly__t_8c_ac0e9a4c3c42db3f161d3b13e483818e7}{Poly\+Parse}} (char \texorpdfstring{$\ast$}{*}str)
+\begin{DoxyCompactList}\small\item\em Переводит полином из строки в полиномную переменную \end{DoxyCompactList}\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{poly__t_8c_a568110bb90f87efc07a4509986ec0339}{Realloc\+\_\+s}} (char \texorpdfstring{$\ast$}{*}str, int size)
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{poly__t_8c_a96dfc5f55d847621d031a52fedd3a32e}{Poly\+Read}} (void)
+\begin{DoxyCompactList}\small\item\em Считывает многочлен в строку \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{poly__t_8c_ab275b9c6603d88a7aa26e341dedb374a}{Poly\+Write}} (char \texorpdfstring{$\ast$}{*}poly\+\_\+str)
+\begin{DoxyCompactList}\small\item\em Выводит многочлен в консоль \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{poly__t_8c_a74876ae937418e8f9f5b3d6798e207a3}{Poly\+Destroy}} (char \texorpdfstring{$\ast$}{*}str)
+\begin{DoxyCompactList}\small\item\em Очищает строку \end{DoxyCompactList}\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{poly__t_8c_a860cba31aa3408b19e6cdb05441f8b52}{Poly\+Format}} (\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly)
+\begin{DoxyCompactList}\small\item\em Переводит полином из полиномной переменной в строку \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} \mbox{\hyperlink{poly__t_8c_ad75bc8b9b6582194078cf8b8662a114e}{Poly\+Add}} (\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly1, \mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly2)
+\begin{DoxyCompactList}\small\item\em Сложение двух полиномов \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} \mbox{\hyperlink{poly__t_8c_a8f79c473cd8d6754ebf7d9227943750b}{Poly\+Sub}} (\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly1, \mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly2)
+\begin{DoxyCompactList}\small\item\em Вычитает из одного полинома другой \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} \mbox{\hyperlink{poly__t_8c_ae61e1ef515e985768ecc95dcc673a384}{Poly\+Mul}} (\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly1, \mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly2)
+\begin{DoxyCompactList}\small\item\em Умножает один полином на второй \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{poly__t_8c_aad9e006fc0b06b4abfb45bde0ae36231}{Poly\+Evaluate}} (int x, \mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly)
+\begin{DoxyCompactList}\small\item\em Вычисляет значение полинома в точке \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{poly__t_8c_a7ee6c69237d31788b2b45b4bda389471}{Poly\+Element}} (int x, \mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} poly)
+\begin{DoxyCompactList}\small\item\em Возвращает коэффициент полинома под данным номером \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} \mbox{\hyperlink{poly__t_8c_a1922b07003cb6778695f9bfa1ee72d8b}{Poly\+From\+Int}} (int n, int \texorpdfstring{$\ast$}{*}str)
+\begin{DoxyCompactList}\small\item\em Создает полином в полиномной переменной (n-\/1) степени \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Функции}
+\Hypertarget{poly__t_8c_ad75bc8b9b6582194078cf8b8662a114e}\index{poly\_t.c@{poly\_t.c}!PolyAdd@{PolyAdd}}
+\index{PolyAdd@{PolyAdd}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyAdd()}{PolyAdd()}}
+{\footnotesize\ttfamily \label{poly__t_8c_ad75bc8b9b6582194078cf8b8662a114e} 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} Poly\+Add (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly1}{, }\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly2}{}\end{DoxyParamCaption})}
+
+
+
+Сложение двух полиномов 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em poly1} & Первый полином \\
+\hline
+{\em poly2} & Второй полином \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Полином в полиномной переменной 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_a2a0d22b82283616b062550bb141293b0}\index{poly\_t.c@{poly\_t.c}!PolyCreate@{PolyCreate}}
+\index{PolyCreate@{PolyCreate}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyCreate()}{PolyCreate()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a2a0d22b82283616b062550bb141293b0} 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} Poly\+Create (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly}{, }\item[{int}]{size}{}\end{DoxyParamCaption})}
+
+\Hypertarget{poly__t_8c_a74876ae937418e8f9f5b3d6798e207a3}\index{poly\_t.c@{poly\_t.c}!PolyDestroy@{PolyDestroy}}
+\index{PolyDestroy@{PolyDestroy}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyDestroy()}{PolyDestroy()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a74876ae937418e8f9f5b3d6798e207a3} 
+void Poly\+Destroy (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{str}{}\end{DoxyParamCaption})}
+
+
+
+Очищает строку 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em poly\+\_\+str} & Указатель на строку \\
+\hline
+\end{DoxyParams}
+\Hypertarget{poly__t_8c_a7ee6c69237d31788b2b45b4bda389471}\index{poly\_t.c@{poly\_t.c}!PolyElement@{PolyElement}}
+\index{PolyElement@{PolyElement}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyElement()}{PolyElement()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a7ee6c69237d31788b2b45b4bda389471} 
+int Poly\+Element (\begin{DoxyParamCaption}\item[{int}]{x}{, }\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly}{}\end{DoxyParamCaption})}
+
+
+
+Возвращает коэффициент полинома под данным номером 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em x} & Номер коэффициента(начинается с "{}0"{}) \\
+\hline
+{\em poly} & Полином в полиномной переменной \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Значение коэффициента 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_aad9e006fc0b06b4abfb45bde0ae36231}\index{poly\_t.c@{poly\_t.c}!PolyEvaluate@{PolyEvaluate}}
+\index{PolyEvaluate@{PolyEvaluate}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyEvaluate()}{PolyEvaluate()}}
+{\footnotesize\ttfamily \label{poly__t_8c_aad9e006fc0b06b4abfb45bde0ae36231} 
+int Poly\+Evaluate (\begin{DoxyParamCaption}\item[{int}]{x}{, }\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly}{}\end{DoxyParamCaption})}
+
+
+
+Вычисляет значение полинома в точке 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em x} & Точка \\
+\hline
+{\em poly} & Полином в полиномной переменной \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Значение в точке 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_a860cba31aa3408b19e6cdb05441f8b52}\index{poly\_t.c@{poly\_t.c}!PolyFormat@{PolyFormat}}
+\index{PolyFormat@{PolyFormat}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyFormat()}{PolyFormat()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a860cba31aa3408b19e6cdb05441f8b52} 
+char \texorpdfstring{$\ast$}{*} Poly\+Format (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly}{}\end{DoxyParamCaption})}
+
+
+
+Переводит полином из полиномной переменной в строку 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em poly} & Полином в полиномной переменной \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Указатель на строку 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_a1922b07003cb6778695f9bfa1ee72d8b}\index{poly\_t.c@{poly\_t.c}!PolyFromInt@{PolyFromInt}}
+\index{PolyFromInt@{PolyFromInt}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyFromInt()}{PolyFromInt()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a1922b07003cb6778695f9bfa1ee72d8b} 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} Poly\+From\+Int (\begin{DoxyParamCaption}\item[{int}]{n}{, }\item[{int \texorpdfstring{$\ast$}{*}}]{poly}{}\end{DoxyParamCaption})}
+
+
+
+Создает полином в полиномной переменной (n-\/1) степени 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em n} & Степень полинома (в данном случаем она будет n-\/1) \\
+\hline
+{\em poly} & Массив коэффициентов \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Полином в полиномной переменной 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_ae61e1ef515e985768ecc95dcc673a384}\index{poly\_t.c@{poly\_t.c}!PolyMul@{PolyMul}}
+\index{PolyMul@{PolyMul}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyMul()}{PolyMul()}}
+{\footnotesize\ttfamily \label{poly__t_8c_ae61e1ef515e985768ecc95dcc673a384} 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} Poly\+Mul (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly1}{, }\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly2}{}\end{DoxyParamCaption})}
+
+
+
+Умножает один полином на второй 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em poly1} & Первый полином \\
+\hline
+{\em poly2} & Второй полином \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Полином в полиномной переменной 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_ac0e9a4c3c42db3f161d3b13e483818e7}\index{poly\_t.c@{poly\_t.c}!PolyParse@{PolyParse}}
+\index{PolyParse@{PolyParse}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyParse()}{PolyParse()}}
+{\footnotesize\ttfamily \label{poly__t_8c_ac0e9a4c3c42db3f161d3b13e483818e7} 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} Poly\+Parse (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{str}{}\end{DoxyParamCaption})}
+
+
+
+Переводит полином из строки в полиномную переменную 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em str} & Строка с полиномом \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Полином в полиномной переменной 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_a96dfc5f55d847621d031a52fedd3a32e}\index{poly\_t.c@{poly\_t.c}!PolyRead@{PolyRead}}
+\index{PolyRead@{PolyRead}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyRead()}{PolyRead()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a96dfc5f55d847621d031a52fedd3a32e} 
+char \texorpdfstring{$\ast$}{*} Poly\+Read (\begin{DoxyParamCaption}\item[{void}]{}{}\end{DoxyParamCaption})}
+
+
+
+Считывает многочлен в строку 
+
+\begin{DoxyReturn}{Возвращает}
+Указатель на строку 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_a8f79c473cd8d6754ebf7d9227943750b}\index{poly\_t.c@{poly\_t.c}!PolySub@{PolySub}}
+\index{PolySub@{PolySub}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolySub()}{PolySub()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a8f79c473cd8d6754ebf7d9227943750b} 
+\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}} Poly\+Sub (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly1}{, }\item[{\mbox{\hyperlink{structpoly__t}{poly\+\_\+t}}}]{poly2}{}\end{DoxyParamCaption})}
+
+
+
+Вычитает из одного полинома другой 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em poly1} & Полином, из которого вычитают \\
+\hline
+{\em poly2} & Полином, который вычитают \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Полином в полиномной переменной 
+\end{DoxyReturn}
+\Hypertarget{poly__t_8c_ab275b9c6603d88a7aa26e341dedb374a}\index{poly\_t.c@{poly\_t.c}!PolyWrite@{PolyWrite}}
+\index{PolyWrite@{PolyWrite}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{PolyWrite()}{PolyWrite()}}
+{\footnotesize\ttfamily \label{poly__t_8c_ab275b9c6603d88a7aa26e341dedb374a} 
+void Poly\+Write (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{poly\+\_\+str}{}\end{DoxyParamCaption})}
+
+
+
+Выводит многочлен в консоль 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em poly\+\_\+str} & Указатель на строку с полиномом \\
+\hline
+\end{DoxyParams}
+\Hypertarget{poly__t_8c_a568110bb90f87efc07a4509986ec0339}\index{poly\_t.c@{poly\_t.c}!Realloc\_s@{Realloc\_s}}
+\index{Realloc\_s@{Realloc\_s}!poly\_t.c@{poly\_t.c}}
+\doxysubsubsection{\texorpdfstring{Realloc\_s()}{Realloc\_s()}}
+{\footnotesize\ttfamily \label{poly__t_8c_a568110bb90f87efc07a4509986ec0339} 
+char \texorpdfstring{$\ast$}{*} Realloc\+\_\+s (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{str}{, }\item[{int}]{size}{}\end{DoxyParamCaption})}
+
